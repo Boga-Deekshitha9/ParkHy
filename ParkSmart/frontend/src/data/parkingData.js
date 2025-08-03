@@ -1,0 +1,166 @@
+// Dummy data for ParkSmart Hyderabad
+
+export const LOCATIONS = [
+  { id: 'ameerpet', name: 'Ameerpet' },
+  { id: 'lbnagar', name: 'LB Nagar' },
+  { id: 'secunderabad', name: 'Secunderabad' },
+  { id: 'koti', name: 'Koti' },
+];
+
+export const PARKING_SPOTS = {
+  ameerpet: [
+    {
+      id: 'ap1',
+      name: 'Ameerpet Metro Parking',
+      type: 'Paid',
+      distance: 0.3,
+      slots: { twoWheeler: { total: 30, available: 12 }, fourWheeler: { total: 20, available: 5 } },
+    },
+    {
+      id: 'ap2',
+      name: 'Ameerpet Mall Parking',
+      type: 'Free',
+      distance: 0.7,
+      slots: { twoWheeler: { total: 40, available: 20 }, fourWheeler: { total: 25, available: 10 } },
+    },
+    {
+      id: 'ap3',
+      name: 'Ameerpet Roadside Parking',
+      type: 'Paid',
+      distance: 0.5,
+      slots: { twoWheeler: { total: 20, available: 8 }, fourWheeler: { total: 10, available: 2 } },
+    },
+    {
+      id: 'ap4',
+      name: 'Ameerpet Plaza Parking',
+      type: 'Free',
+      distance: 1.1,
+      slots: { twoWheeler: { total: 25, available: 15 }, fourWheeler: { total: 12, available: 6 } },
+    },
+    {
+      id: 'ap5',
+      name: 'Ameerpet Tower Parking',
+      type: 'Paid',
+      distance: 1.5,
+      slots: { twoWheeler: { total: 18, available: 7 }, fourWheeler: { total: 8, available: 3 } },
+    },
+    {
+      id: 'ap6',
+      name: 'Ameerpet Community Hall Parking',
+      type: 'Free',
+      distance: 2.0,
+      slots: { twoWheeler: { total: 22, available: 11 }, fourWheeler: { total: 10, available: 4 } },
+    },
+  ],
+  lbnagar: [
+    {
+      id: 'lb1',
+      name: 'LB Nagar Bus Stand Parking',
+      type: 'Paid',
+      distance: 0.2,
+      slots: { twoWheeler: { total: 25, available: 8 }, fourWheeler: { total: 15, available: 3 } },
+    },
+    {
+      id: 'lb2',
+      name: 'LB Nagar Metro Parking',
+      type: 'Free',
+      distance: 0.5,
+      slots: { twoWheeler: { total: 35, available: 15 }, fourWheeler: { total: 18, available: 7 } },
+    },
+    {
+      id: 'lb3',
+      name: 'LB Nagar Market Parking',
+      type: 'Paid',
+      distance: 1.0,
+      slots: { twoWheeler: { total: 20, available: 10 }, fourWheeler: { total: 10, available: 5 } },
+    },
+  ],
+  secunderabad: [
+    {
+      id: 'sc1',
+      name: 'Secunderabad Railway Parking',
+      type: 'Paid',
+      distance: 0.4,
+      slots: { twoWheeler: { total: 50, available: 25 }, fourWheeler: { total: 30, available: 12 } },
+    },
+    {
+      id: 'sc2',
+      name: 'Secunderabad Mall Parking',
+      type: 'Free',
+      distance: 0.9,
+      slots: { twoWheeler: { total: 20, available: 10 }, fourWheeler: { total: 10, available: 4 } },
+    },
+    {
+      id: 'sc3',
+      name: 'Secunderabad Clock Tower Parking',
+      type: 'Paid',
+      distance: 1.2,
+      slots: { twoWheeler: { total: 30, available: 18 }, fourWheeler: { total: 15, available: 7 } },
+    },
+    {
+      id: 'sc4',
+      name: 'Secunderabad Parade Grounds Parking',
+      type: 'Free',
+      distance: 1.7,
+      slots: { twoWheeler: { total: 40, available: 20 }, fourWheeler: { total: 20, available: 10 } },
+    },
+    {
+      id: 'sc5',
+      name: 'Secunderabad Club Parking',
+      type: 'Paid',
+      distance: 2.1,
+      slots: { twoWheeler: { total: 25, available: 12 }, fourWheeler: { total: 12, available: 5 } },
+    },
+    {
+      id: 'sc6',
+      name: 'Secunderabad Hospital Parking',
+      type: 'Free',
+      distance: 2.5,
+      slots: { twoWheeler: { total: 18, available: 8 }, fourWheeler: { total: 8, available: 2 } },
+    },
+    {
+      id: 'sc7',
+      name: 'Secunderabad Stadium Parking',
+      type: 'Paid',
+      distance: 3.0,
+      slots: { twoWheeler: { total: 35, available: 15 }, fourWheeler: { total: 18, available: 6 } },
+    },
+  ],
+  koti: [
+    {
+      id: 'kt1',
+      name: 'Koti Bus Stand Parking',
+      type: 'Paid',
+      distance: 0.6,
+      slots: { twoWheeler: { total: 28, available: 9 }, fourWheeler: { total: 16, available: 6 } },
+    },
+    {
+      id: 'kt2',
+      name: 'Koti Shopping Complex Parking',
+      type: 'Free',
+      distance: 1.1,
+      slots: { twoWheeler: { total: 22, available: 11 }, fourWheeler: { total: 12, available: 5 } },
+    },
+    {
+      id: 'kt3',
+      name: 'Koti Library Parking',
+      type: 'Paid',
+      distance: 1.5,
+      slots: { twoWheeler: { total: 15, available: 7 }, fourWheeler: { total: 7, available: 2 } },
+    },
+    {
+      id: 'kt4',
+      name: 'Koti Hospital Parking',
+      type: 'Free',
+      distance: 2.0,
+      slots: { twoWheeler: { total: 18, available: 8 }, fourWheeler: { total: 8, available: 3 } },
+    },
+    {
+      id: 'kt5',
+      name: 'Koti Market Parking',
+      type: 'Paid',
+      distance: 2.3,
+      slots: { twoWheeler: { total: 20, available: 10 }, fourWheeler: { total: 10, available: 4 } },
+    },
+  ],
+}; 

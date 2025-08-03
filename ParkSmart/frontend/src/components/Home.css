@@ -1,0 +1,65 @@
+.home-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  min-height: 100vh;
+  padding: 2em 1em 1em 1em;
+  background: linear-gradient(135deg, #e3f0ff 0%, #f6f8fa 100%);
+}
+.home-header {
+  text-align: center;
+  margin-bottom: 0.2em;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  position: relative;
+  left: -40px;
+}
+.hypark-logo {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+.hypark-logo.large {
+  width: 320px;
+  max-width: 95vw;
+  margin-bottom: -38px;
+  margin-top: 1em;
+  display: block;
+  padding-bottom: 0;
+}
+.subtitle {
+  color: #2d7cff;
+  font-size: 1.1em;
+  margin-top: 0.5em;
+}
+.home-options {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5em;
+  width: 100%;
+  max-width: 350px;
+  margin-bottom: 2em;
+  align-items: center;
+}
+.home-graphics {
+  display: flex;
+  gap: 1.5em;
+  margin-top: 2em;
+  font-size: 2em;
+  justify-content: center;
+}
+.icon {
+  filter: drop-shadow(0 2px 6px rgba(45,124,255,0.08));
+}
+@media (min-width: 600px) {
+  .home-container {
+    padding-top: 3em;
+  }
+  .home-header h1 {
+    font-size: 2.5em;
+  }
+} 

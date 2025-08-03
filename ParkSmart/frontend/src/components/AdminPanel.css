@@ -1,0 +1,55 @@
+.admin-container {
+  max-width: 500px;
+  margin: 2em auto;
+  background: #fff;
+  border-radius: 14px;
+  box-shadow: 0 2px 12px rgba(45,124,255,0.08);
+  padding: 2em 1.5em 2em 1.5em;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+h2 {
+  color: #2d7cff;
+  margin-bottom: 1.5em;
+}
+.admin-login {
+  display: flex;
+  flex-direction: column;
+  gap: 1em;
+  width: 100%;
+  max-width: 300px;
+}
+.admin-login input {
+  padding: 0.7em 1em;
+  border-radius: 6px;
+  border: 1px solid #b3c6e0;
+  font-size: 1em;
+  background: #f6f8fa;
+}
+.admin-spots-list {
+  width: 100%;
+  margin-top: 2em;
+  display: flex;
+  flex-direction: column;
+  gap: 1.2em;
+}
+.admin-spot-card {
+  padding: 1.2em 1em;
+}
+.admin-slot-row {
+  display: flex;
+  align-items: center;
+  gap: 1em;
+  margin-top: 0.7em;
+}
+input[type="checkbox"] {
+  width: 20px;
+  height: 20px;
+  accent-color: #2d7cff;
+}
+@media (max-width: 600px) {
+  .admin-container {
+    padding: 1em 0.5em;
+  }
+} 

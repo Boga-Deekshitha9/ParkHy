@@ -1,0 +1,77 @@
+.slotgrid-container {
+  max-width: 600px;
+  margin: 2em auto;
+  background: #fff;
+  border-radius: 14px;
+  box-shadow: 0 2px 12px rgba(45,124,255,0.08);
+  padding: 2em 1.5em 2em 1.5em;
+}
+h2 {
+  text-align: center;
+  color: #2d7cff;
+  margin-bottom: 1.5em;
+}
+.slot-section {
+  margin-bottom: 2em;
+}
+.slot-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.7em;
+  margin-top: 0.7em;
+}
+.slot-box {
+  width: 38px;
+  height: 38px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 7px;
+  font-weight: 600;
+  font-size: 1em;
+  border: 2px solid #e3e8f0;
+  background: #f6f8fa;
+  cursor: pointer;
+  transition: background 0.2s, border 0.2s, box-shadow 0.2s;
+}
+.slot-box.available {
+  background: #e6fbe6;
+  border-color: #3ecf3e;
+  color: #1a7c1a;
+}
+.slot-box.occupied {
+  background: #ffeaea;
+  border-color: #e23c3c;
+  color: #a11a1a;
+  cursor: not-allowed;
+}
+.slot-box.reserved {
+  background: #e6f0ff;
+  border-color: #2d7cff;
+  color: #1a3c7c;
+  cursor: not-allowed;
+}
+.slot-box.selected {
+  background: #2d7cff;
+  border-color: #1a5dcc;
+  color: #fff;
+  box-shadow: 0 2px 8px rgba(45,124,255,0.12);
+}
+.slot-legend {
+  display: flex;
+  gap: 1em;
+  align-items: center;
+  margin-top: 1.5em;
+  font-size: 0.98em;
+  justify-content: center;
+}
+@media (max-width: 600px) {
+  .slotgrid-container {
+    padding: 1em 0.5em;
+  }
+  .slot-box {
+    width: 32px;
+    height: 32px;
+    font-size: 0.95em;
+  }
+} 

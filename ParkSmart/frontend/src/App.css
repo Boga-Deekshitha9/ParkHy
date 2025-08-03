@@ -1,0 +1,49 @@
+/* ParkSmart App global styles */
+body {
+  background: #f6f8fa;
+}
+.App {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+.fade-enter {
+  opacity: 0;
+  transform: translateY(20px);
+}
+.fade-enter-active {
+  opacity: 1;
+  transform: translateY(0);
+  transition: opacity 300ms, transform 300ms;
+}
+.fade-exit {
+  opacity: 1;
+}
+.fade-exit-active {
+  opacity: 0;
+  transition: opacity 200ms;
+}
+.park-btn {
+  background: #2d7cff;
+  color: #fff;
+  border-radius: 8px;
+  padding: 0.75em 2em;
+  font-size: 1.1em;
+  font-weight: 600;
+  box-shadow: 0 2px 8px rgba(45,124,255,0.08);
+  transition: background 0.2s;
+}
+.park-btn:hover {
+  background: #1a5dcc;
+}
+.card {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+  padding: 1.5em;
+  margin: 1em 0;
+  transition: box-shadow 0.2s;
+}
+.card:hover {
+  box-shadow: 0 4px 24px rgba(45,124,255,0.12);
+}
